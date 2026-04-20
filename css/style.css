@@ -1,0 +1,235 @@
+/* CSS Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: inherit;
+}
+
+/* Your styles (mobile-first) */
+body {
+  margin: 10px;
+  font-family: "Noto Sans", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.credits {
+  color: #777;
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.credits a {
+  color: #000;
+  font-weight: bold;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  margin: 30px;
+}
+
+.billInfo {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 25px 0;
+  padding-left: 5px;
+}
+
+.billInfo > * {
+  margin: 5px 0;
+}
+
+.paymentInfo,
+.emailInfo,
+.addressInfo {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.heading {
+  display: flex;
+  flex: 1;
+  margin-bottom: 20px;
+  padding-left: 5px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  flex: 2;
+  margin: 0px;
+}
+
+.addressInfo > .heading {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.addressInfo > .details {
+  display: flex;
+  flex: 2;
+  width: 100%;
+}
+
+.infobox {
+  display: flex;
+  flex-direction: column;
+  margin: 5px 0;
+}
+
+.infobox > * {
+  margin: 3px;
+  font-weight: 350;
+}
+
+label {
+  font-size: medium;
+  font-weight: 350;
+}
+
+.pin {
+  display: flex;
+  justify-content: space-between;
+}
+
+.expiry.infobox,
+.cvv.infobox {
+  display: flex;
+  flex: 0.48;
+}
+
+.others {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.city.infobox,
+.state.infobox,
+.zip.infobox {
+  display: flex;
+  width: 30%;
+}
+
+.saveInfo {
+  display: flex;
+  justify-content: flex-end;
+}
+
+input {
+  border: 1px solid gray;
+  border-radius: 3px;
+  padding: 8px;
+  background-color: #FAFAFA;
+}
+
+button {
+  border: 0 solid black;
+  border-radius: 3px;
+  padding: 14px;
+  background-color: #6366F1;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.heading {
+  font-weight: 500;
+}
+
+.cardSvg {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+}
+
+.cardSvg > input {
+  padding: 10px 10px 10px 40px;
+  width: 100%;
+}
+
+select {
+  border: 1px solid gray;
+  border-radius: 3px;
+  padding: 8px;
+  background-color: #FAFAFA;
+}
+
+input:focus,
+select:focus {
+  border-color: #4338CA;
+  outline: none;
+  box-shadow: 0 0 5px rgba(99, 102, 241, 0.5);
+}
+
+button:hover {
+  background-color: #4338CA;
+}
+
+/* Tablet and larger screens (min-width: 426px) */
+@media (min-width: 426px) {
+  .container {
+    width: 80%;
+    height: 100vh;
+    margin: 30px;
+  }
+
+  .heading {
+    display: flex;
+    flex: 1;
+    padding-top: 6px;
+    margin-bottom: 0;
+    padding-left: 0;
+  }
+
+  .billInfo {
+    padding-left: 0;
+  }
+
+  .paymentInfo,
+  .emailInfo,
+  .addressInfo {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+
+  .addressInfo > .heading {
+    display: flex;
+    flex: 1;
+    width: 33%;
+  }
+
+  .addressInfo > .details {
+    display: flex;
+    flex: 2;
+    width: 66%;
+  }
+}
